@@ -1,0 +1,69 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+    xmlns:fx="http://javafx.com/fxml"
+    spacing="20"
+    styleClass="contenido-principal">
+
+    <Label
+        text="Mis cuentas"
+        styleClass="titulo-principal"/>
+
+    <Label
+        text="Consulta la información de tus cuentas bancarias."
+        styleClass="subtitulo"/>
+
+
+
+    <VBox spacing="12" styleClass="tarjeta-saldo">
+
+        <Label text="Cuenta de débito"/>
+
+        <Label
+            text="Cuenta terminación •••• 2048"/>
+
+        <Label
+            text="Saldo disponible"
+            styleClass="subtitulo"/>
+
+        <Label
+            text="MXN $25,000.00"
+            styleClass="cantidad-saldo"/>
+
+        <Label text="Estado: Activa"/>
+
+    </VBox>
+
+    <VBox spacing="12" styleClass="panel-movimientos">
+
+        <Label
+            text="Información de la cuenta"
+            styleClass="titulo-seccion"/>
+
+        <HBox>
+            <Label text="Titular:"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label text="Sophia"/>
+        </HBox>
+
+        <Separator/>
+
+        <HBox>
+            <Label text="Tipo de cuenta:"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label text="Débito"/>
+        </HBox>
+
+        <Separator/>
+
+        <HBox>
+            <Label text="Moneda:"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label text="Pesos mexicanos (MXN)"/>
+        </HBox>
+
+    </VBox>
+
+</VBox>

@@ -1,0 +1,63 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+    xmlns:fx="http://javafx.com/fxml"
+    fx:controller="com.ejemplo.LoginController"
+    alignment="CENTER"
+    spacing="20"
+    styleClass="root-banco">
+
+    <VBox
+        alignment="CENTER"
+        spacing="18"
+        maxWidth="380"
+        styleClass="panel">
+
+         <Label
+            text="SISTEMA BANCARIO"
+            styleClass="titulo"/>
+
+        <Label
+            text="Bienvenido de nuevo"
+            styleClass="subtitulo"/>
+
+        <VBox spacing="8">
+            <Label text="Correo electrónico"/>
+            <TextField
+                fx:id="txtCorreo"
+                promptText="Ingresa tu correo"
+                styleClass="campo"/>
+        </VBox>
+
+        <VBox spacing="8">
+            <Label text="Contraseña"/>
+            <PasswordField
+                fx:id="txtPassword"
+                promptText="Ingresa tu contraseña"
+                styleClass="campo"/>
+        </VBox>
+
+        <Button
+            text="Iniciar sesión"
+            onAction="#iniciarSesion"
+            maxWidth="Infinity"
+            styleClass="boton-primario"/>
+
+        <Label
+            text="¿Todavía no tienes una cuenta?"
+            styleClass="texto-secundario"/>
+
+            <Button
+            text="Crear una cuenta"
+            onAction="#abrirRegistro"
+            maxWidth="Infinity"
+            styleClass="boton-registro"/>
+
+        <Label
+            text="Tu app de confianza para gestionar tus finanzas"
+            styleClass="texto-secundario"/>
+
+    </VBox>
+    
+</VBox>

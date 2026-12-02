@@ -1,0 +1,97 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane
+    xmlns:fx="http://javafx.com/fxml"
+    fx:controller="com.ejemplo.DashboardController"
+    styleClass="dashboard">
+
+        <!-- Parte de arriba -->
+        <top>
+            <HBox
+                alignment="CENTER_LEFT"
+                spacing="15"
+                styleClass="barra-superior">
+
+                <Label
+                text="Sistema Bancario"
+                styleClass="nombre-banco"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <VBox spacing="3" alignment="CENTER_RIGHT">
+                    <Label
+                    text="Sophia"
+                    styleClass="nombre-usuario"/>
+
+                    <Label
+                    text="Cliente"
+                    styleClass="tipo-usuario"/>
+                </VBox>
+
+            </HBox>
+            </top>
+
+        <!-- Parte del costado -->
+        <left>
+            <VBox
+                spacing="20"
+                styleClass="menu-lateral">
+
+                <Label text="MENÚ" styleClass="titulo-menu"/>
+
+                <Button text="Inicio" 
+                        maxWidth="Infinity"
+                        onAction="#btnInicio"/>
+            
+                <Button text="Mis cuentas" 
+                    maxWidth="Infinity" 
+                    onAction="#btnMisCuentas"/>
+
+                    <Button text="Mis tarjetas" 
+                    maxWidth="Infinity" 
+                    onAction="#btnMisTarjetas"/>
+
+                    <Button text="Transferencias" 
+                    maxWidth="Infinity" 
+                    onAction="#btnTransferencias"/>
+
+                <Button text="Movimientos" 
+                    maxWidth="Infinity" 
+                    onAction="#btnMovimientos"/>
+
+                <Button text="Depositos" 
+                    maxWidth="Infinity" 
+                    onAction="#btnDepositos"/>
+
+                <Button text="Cerrar sesion" 
+                    maxWidth="Infinity"
+                    onAction="#btnCerrarSesion"/>
+
+            </VBox>
+        </left>
+
+        <!-- Parte del centro -->
+        <center>
+            <ScrollPane
+             fx:id="contenedorCentral"
+                fitToWidth="true"
+                fitToHeight="false"
+                hbarPolicy="NEVER"
+                vbarPolicy="AS_NEEDED"
+                styleClass="scroll-dashboard">
+
+                <content>
+                    <VBox
+                        spacing="20"
+                        styleClass="contenido-principal">
+
+                        <Label text="Cargando pantalla..."/>
+
+                     </VBox>
+                
+                </content>
+            </ScrollPane>
+        </center>
+</BorderPane>

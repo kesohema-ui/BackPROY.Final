@@ -1,0 +1,129 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      spacing="22"
+      styleClass="contenido-principal">
+
+    <VBox spacing="5">
+        <Label text="Depósitos"
+               styleClass="titulo-principal"/>
+        <Label text="Registra y consulta depósitos en tus cuentas."
+               styleClass="subtitulo"/>
+    </VBox>
+
+    <HBox spacing="18" alignment="TOP_LEFT">
+
+        <!-- DATOS -->
+        <VBox spacing="18"
+              prefWidth="420"
+              style="-fx-background-color: white; -fx-background-radius: 15; -fx-padding: 24;">
+
+            <Label text="Nuevo depósito"
+                   styleClass="titulo-seccion"/>
+
+            <VBox spacing="7">
+                <Label text="Cuenta de destino"
+                       style="-fx-font-weight: bold;"/>
+                <ComboBox promptText="Selecciona una cuenta"
+                          maxWidth="Infinity"/>
+            </VBox>
+
+            <VBox spacing="7">
+                <Label text="Importe del depósito"
+                       style="-fx-font-weight: bold;"/>
+                <TextField promptText="MXN $0.00"/>
+            </VBox>
+
+            <VBox spacing="7">
+                <Label text="Método de depósito"
+                       style="-fx-font-weight: bold;"/>
+                <ComboBox promptText="Selecciona un método"
+                          maxWidth="Infinity">
+                    <items>
+                        <FXCollections fx:factory="observableArrayList">
+                            <String fx:value="Efectivo"/>
+                            <String fx:value="Transferencia"/>
+                            <String fx:value="Cheque"/>
+                        </FXCollections>
+                    </items>
+                </ComboBox>
+            </VBox>
+
+            <VBox spacing="7">
+                <Label text="Referencia"
+                       style="-fx-font-weight: bold;"/>
+                <TextField promptText="Número de referencia (opcional)"/>
+            </VBox>
+
+            <Button text="Registrar depósito"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #233B5B; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 9; -fx-padding: 13;"/>
+
+        </VBox>
+
+        <!-- INFO -->
+        <VBox spacing="15"
+              prefWidth="270"
+              style="-fx-background-color: #233B5B; -fx-background-radius: 15; -fx-padding: 22;">
+
+            <Label text="INFORMACIÓN"
+                   style="-fx-text-fill: #B9CCDF; -fx-font-size: 11px; -fx-font-weight: bold;"/>
+
+            <Label text="Antes de registrar"
+                   style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+            <Label text="Verifica que la cuenta seleccionada sea correcta."
+                   wrapText="true"
+                   style="-fx-text-fill: #E1EAF3;"/>
+
+            <Separator style="-fx-background-color: #607A96;"/>
+
+            <Label text="1. Selecciona tu cuenta."
+                   wrapText="true"
+                   style="-fx-text-fill: white;"/>
+
+            <Label text="2. Introduce el importe."
+                   wrapText="true"
+                   style="-fx-text-fill: white;"/>
+
+            <Label text="3. Selecciona el método."
+                   wrapText="true"
+                   style="-fx-text-fill: white;"/>
+
+            <Label text="4. Registra la operación."
+                   wrapText="true"
+                   style="-fx-text-fill: white;"/>
+
+            <Label text="Los depósitos se reflejarán en el historial una vez confirmados."
+                   wrapText="true"
+                   style="-fx-text-fill: #B9CCDF; -fx-font-size: 11px;"/>
+
+        </VBox>
+
+    </HBox>
+
+    <!-- UTL DEP -->
+    <VBox spacing="14"
+          style="-fx-background-color: white; -fx-background-radius: 14; -fx-padding: 22;">
+
+        <Label text="Últimos depósitos"
+               styleClass="titulo-seccion"/>
+
+        <HBox alignment="CENTER_LEFT">
+            <VBox spacing="4">
+                <Label text="Depósito en cuenta"/>
+                <Label text="24 de noviembre de 2026"
+                       style="-fx-text-fill: #8994A3; -fx-font-size: 11px;"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label text="+ MXN $25,000.00"
+                   style="-fx-text-fill: #23834E; -fx-font-weight: bold;"/>
+        </HBox>
+
+    </VBox>
+
+</VBox>

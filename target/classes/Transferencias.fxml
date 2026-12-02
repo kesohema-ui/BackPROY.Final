@@ -1,0 +1,88 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      spacing="22"
+      styleClass="contenido-principal">
+
+    <VBox spacing="5">
+        <Label text="Transferencias"
+               styleClass="titulo-principal"/>
+        <Label text="Envía dinero de manera sencilla y segura."
+               styleClass="subtitulo"/>
+    </VBox>
+
+
+    <VBox spacing="3">
+        
+        <Label text="Realiza operaciones entre cuentas."
+                   style="-fx-text-fill: #64748B;"/>
+    </VBox>
+
+
+    <VBox spacing="18"
+          maxWidth="650"
+          style="-fx-background-color: white; -fx-background-radius: 16; -fx-padding: 25;">
+
+        <Label text="Nueva transferencia"
+               styleClass="titulo-seccion"/>
+
+        <VBox spacing="7">
+            <Label text="Cuenta de origen"
+                   style="-fx-font-weight: bold;"/>
+            <ComboBox promptText="Selecciona tu cuenta"
+                      maxWidth="Infinity"/>
+        </VBox>
+
+        <VBox spacing="7">
+            <Label text="CLABE o cuenta de destino"
+                   style="-fx-font-weight: bold;"/>
+            <TextField promptText="Ingresa los 18 dígitos de la CLABE"/>
+        </VBox>
+
+        <VBox spacing="7">
+            <Label text="Nombre del beneficiario"
+                   style="-fx-font-weight: bold;"/>
+            <TextField promptText="Nombre completo"/>
+        </VBox>
+
+        <VBox spacing="7">
+            <Label text="Banco receptor"
+                   style="-fx-font-weight: bold;"/>
+            <ComboBox promptText="Selecciona el banco"
+                      maxWidth="Infinity"/>
+        </VBox>
+
+        <VBox spacing="7">
+            <Label text="Importe a transferir"
+                   style="-fx-font-weight: bold;"/>
+            <TextField promptText="MXN $0.00"/>
+        </VBox>
+
+        <VBox spacing="7">
+            <Label text="Concepto"
+                   style="-fx-font-weight: bold;"/>
+            <TextField promptText="Ej. Pago de servicio"/>
+        </VBox>
+
+        <Separator/>
+
+        <HBox alignment="CENTER_LEFT">
+            <Label text="Comisión"
+                   style="-fx-text-fill: #64748B;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label text="MXN $0.00"
+                   style="-fx-font-weight: bold;"/>
+        </HBox>
+
+        <Button text="Continuar transferencia"
+                maxWidth="Infinity"
+                style="-fx-background-color: #233B5B; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 9; -fx-padding: 13;"/>
+
+        <Label text="Verifica los datos antes de confirmar tu operación."
+               style="-fx-text-fill: #8994A3; -fx-font-size: 11px;"/>
+
+    </VBox>
+mvn 
+</VBox>

@@ -1,0 +1,128 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      spacing="24"
+      styleClass="contenido-principal">
+
+    <VBox spacing="5">
+        <Label text="Mis tarjetas"
+               styleClass="titulo-principal"/>
+        <Label text="Administra tus medios de pago y consulta sus detalles."
+               styleClass="subtitulo"/>
+    </VBox>
+
+    <HBox spacing="18">
+
+        <!-- DEBITO-->
+        <VBox spacing="15"
+              prefWidth="330"
+              prefHeight="205"
+              style="-fx-background-color: linear-gradient(to bottom right, #142B49, #315D87); -fx-background-radius: 18; -fx-padding: 22;">
+
+            <HBox alignment="CENTER_LEFT">
+                <Label text="SISTEMA BANCARIO"
+                       style="-fx-text-fill: white; -fx-font-size: 13px; -fx-font-weight: bold;"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="VISA"
+                       style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"/>
+            </HBox>
+
+            <Label text="▦"
+                   style="-fx-text-fill: #D8E5F2; -fx-font-size: 28px;"/>
+
+            <VBox spacing="5">
+                <Label text="••••  ••••  ••••  2048"
+                       style="-fx-text-fill: white; -fx-font-size: 17px;"/>
+                <HBox alignment="CENTER_LEFT">
+                    <VBox spacing="3">
+                        <Label text="TITULAR"
+                               style="-fx-text-fill: #B9CCDF; -fx-font-size: 9px;"/>
+                        <Label text="SOPHIA"
+                               style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                    </VBox>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <VBox spacing="3">
+                        <Label text="TIPO"
+                               style="-fx-text-fill: #B9CCDF; -fx-font-size: 9px;"/>
+                        <Label text="DÉBITO"
+                               style="-fx-text-fill: white;"/>
+                    </VBox>
+                </HBox>
+            </VBox>
+        </VBox>
+
+        <!-- CREDITO-->
+        <VBox spacing="15"
+              prefWidth="330"
+              prefHeight="205"
+              style="-fx-background-color: linear-gradient(to bottom right, #303B4B, #65758A); -fx-background-radius: 18; -fx-padding: 22;">
+
+            <HBox alignment="CENTER_LEFT">
+                <Label text="SISTEMA BANCARIO"
+                       style="-fx-text-fill: white; -fx-font-size: 13px; -fx-font-weight: bold;"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="VISA"
+                       style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"/>
+            </HBox>
+
+            <Label text="▦"
+                   style="-fx-text-fill: #E1E6EC; -fx-font-size: 28px;"/>
+
+            <VBox spacing="5">
+                <Label text="••••  ••••  ••••  7812"
+                       style="-fx-text-fill: white; -fx-font-size: 17px;"/>
+                <HBox alignment="CENTER_LEFT">
+                    <VBox spacing="3">
+                        <Label text="TITULAR"
+                               style="-fx-text-fill: #D4DCE5; -fx-font-size: 9px;"/>
+                        <Label text="SOPHIA"
+                               style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                    </VBox>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <VBox spacing="3">
+                        <Label text="TIPO"
+                               style="-fx-text-fill: #D4DCE5; -fx-font-size: 9px;"/>
+                        <Label text="CRÉDITO"
+                               style="-fx-text-fill: white;"/>
+                    </VBox>
+                </HBox>
+            </VBox>
+        </VBox>
+
+    </HBox>
+
+    <VBox spacing="15"
+          style="-fx-background-color: white; -fx-background-radius: 14; -fx-padding: 22;">
+
+        <Label text="Información de tus tarjetas"
+               styleClass="titulo-seccion"/>
+
+        <HBox alignment="CENTER_LEFT">
+            <VBox spacing="4">
+                <Label text="Tarjeta de débito"/>
+                <Label text="Cuenta asociada: 2048"
+                       style="-fx-text-fill: #7C8795;"/>
+            </VBox>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label text="ACTIVA"
+                   style="-fx-text-fill: #16845B; -fx-font-weight: bold;"/>
+        </HBox>
+
+        <Separator/>
+
+        <HBox alignment="CENTER_LEFT">
+            <VBox spacing="4">
+                <Label text="Tarjeta de crédito"/>
+                <Label text="Cuenta asociada: 7812"
+                       style="-fx-text-fill: #7C8795;"/>
+            </VBox>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label text="ACTIVA"
+                   style="-fx-text-fill: #16845B; -fx-font-weight: bold;"/>
+        </HBox>
+
+    </VBox>
+
+</VBox>

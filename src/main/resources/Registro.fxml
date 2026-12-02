@@ -1,0 +1,109 @@
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<VBox
+    
+    xmlns:fx="http://javafx.com/fxml"
+    fx:controller="com.ejemplo.RegistroController"
+    alignment="CENTER"
+    spacing="20"
+    styleClass="root-banco">   
+    
+    
+    <VBox
+        alignment="CENTER"
+        spacing="15"
+        maxWidth="400"
+        styleClass="panel">
+
+        
+
+        <Label
+            text="Sistema Bancario"
+            styleClass="titulo"/>
+
+        <Button
+            fx:id="btnReturn"
+            text="Ya tengo una cuenta"
+            onAction="#btnReturn"
+            maxWidth="Infinity"
+            styleClass="back-button"/>
+
+
+        <Label
+            text="Crear una cuenta"
+            styleClass="subtitulo"/>
+
+        <VBox spacing="6">
+            <Label text="Nombre completo"/>
+            <TextField
+                fx:id="txtNombre"
+                promptText="Ingresa tu nombre"
+                styleClass="campo"/>
+        </VBox>
+
+        <VBox spacing="6">
+            <Label text="Apellido completo"/>
+            <TextField
+                fx:id="txtApellido"
+                promptText="Ingresa tu apellido"
+                styleClass="campo"/>
+        </VBox>
+
+        <VBox spacing="6">
+            <Label text="Correo electrónico"/>
+            <TextField
+                fx:id="txtCorreo"
+                promptText="Ingresa tu correo"
+                styleClass="campo"/>
+        </VBox>
+
+        <VBox spacing="6">
+            <Label text="Teléfono"/>
+            <TextField
+                fx:id="txtTelefono"
+                promptText="Ingresa tu teléfono"
+                styleClass="campo"/>
+        </VBox>
+
+        <VBox spacing="6">
+            <Label text="Direccion"/>
+            <TextField
+                fx:id="txtDireccion"
+                promptText="Ingresa tu dirección"
+                styleClass="campo"/>
+        </VBox>
+
+        <VBox spacing="6">
+            <Label text="Contraseña"/>
+            <PasswordField
+                fx:id="txtPassword"
+                promptText="Crea una contraseña"
+                styleClass="campo"/>
+        </VBox>
+
+        <VBox spacing="6">
+            <Label text="Confirmar contraseña"/>
+            <PasswordField
+                fx:id="txtConfirmarPassword"
+                promptText="Repite tu contraseña"
+                styleClass="campo"/>
+        </VBox>
+
+        <Button
+            fx:id="btnSave"
+            text="Registrarme"
+            onAction="#registrarUsuario"
+            maxWidth="Infinity"
+            styleClass="boton-primario"/>
+
+        <Label
+            text="Tus datos estarán protegidos."
+            styleClass="texto-secundario"/>
+
+    </VBox>
+
+</VBox>

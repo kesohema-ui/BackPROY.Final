@@ -1,0 +1,88 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+    xmlns:fx="http://javafx.com/fxml"
+    spacing="20"
+    styleClass="contenido-principal">
+
+    <Label
+        text="Bienvenida, Sophia"
+        styleClass="titulo-principal"/>
+
+    <Label
+        text="Aquí puedes consultar el resumen de tus cuentas."
+        styleClass="subtitulo"/>
+
+    <!-- Saldo -->
+    <VBox spacing="10" styleClass="tarjeta-saldo">
+
+        <Label text="Saldo disponible"/>
+
+        <Label
+            text="MXN $25,000.00"
+            styleClass="cantidad-saldo"/>
+
+        <Label text="Cuenta terminación •••• 2048"/>
+
+    </VBox>
+
+    <!-- Operaciones -->
+    <Label
+        text="Operaciones bancarias"
+        styleClass="titulo-seccion"/>
+
+    <VBox spacing="12" styleClass="panel-movimientos">
+
+        <HBox alignment="CENTER_LEFT">
+
+            <VBox spacing="4">
+                <Label text="Depósito recibido"/>
+                <Label text="24 de noviembre de 2026"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label
+                text="MXN $25,000.00"
+                styleClass="movimiento-positivo"/>
+
+        </HBox>
+
+        <Separator/>
+
+        <HBox alignment="CENTER_LEFT">
+
+            <VBox spacing="4">
+                <Label text="Compra con tarjeta"/>
+                <Label text="23 de noviembre de 2026"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label
+                text="MXN $50.00"
+                styleClass="movimiento-negativo"/>
+
+        </HBox>
+
+        <Separator/>
+
+        <HBox alignment="CENTER_LEFT">
+
+            <VBox spacing="4">
+                <Label text="Transferencia recibida"/>
+                <Label text="22 de noviembre de 2026"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label
+                text="MXN $500.00"
+                styleClass="movimiento-positivo"/>
+
+        </HBox>
+
+    </VBox>
+
+</VBox>
