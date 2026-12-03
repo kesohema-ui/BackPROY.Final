@@ -1,141 +1,91 @@
 
 <?import javafx.scene.control.*?>
+
+<?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
 <VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.ejemplo.controller.MovimientosController"
       spacing="22"
       styleClass="contenido-principal">
 
+    <!-- ENCABEZADO -->
     <VBox spacing="5">
         <Label text="Movimientos"
                styleClass="titulo-principal"/>
+
         <Label text="Consulta las operaciones realizadas en tus cuentas."
                styleClass="subtitulo"/>
     </VBox>
 
-    <!-- RESUMEN -->
+    <!-- RESUMEN DE OPERACIONES -->
     <HBox spacing="15">
 
+        <!-- DINERO RECIBIDO -->
         <VBox spacing="8"
               prefWidth="220"
-              style="-fx-background-color: #EAF3EE; -fx-background-radius: 13; -fx-padding: 18;">
+              style="-fx-background-color: #EAF3EE;
+                     -fx-background-radius: 13;
+                     -fx-padding: 18;">
 
             <Label text="DINERO RECIBIDO"
-                   style="-fx-font-size: 10px; -fx-text-fill: #477A60; -fx-font-weight: bold;"/>
+                   style="-fx-font-size: 10px;
+                          -fx-text-fill: #477A60;
+                          -fx-font-weight: bold;"/>
 
-            <Label text="MXN $25,500.00"
-                   style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #24734D;"/>
+            <Label fx:id="lblDineroRecibido"
+                   text="MXN $0.00"
+                   style="-fx-font-size: 20px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #24734D;"/>
 
             <Label text="Este mes"
                    style="-fx-text-fill: #648171;"/>
-
         </VBox>
 
+        <!-- DINERO ENVIADO -->
         <VBox spacing="8"
               prefWidth="220"
-              style="-fx-background-color: #F8EEEE; -fx-background-radius: 13; -fx-padding: 18;">
+              style="-fx-background-color: #F8EEEE;
+                     -fx-background-radius: 13;
+                     -fx-padding: 18;">
 
             <Label text="DINERO ENVIADO"
-                   style="-fx-font-size: 10px; -fx-text-fill: #9B6464; -fx-font-weight: bold;"/>
+                   style="-fx-font-size: 10px;
+                          -fx-text-fill: #9B6464;
+                          -fx-font-weight: bold;"/>
 
-            <Label text="MXN $1,250.00"
-                   style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #A64D4D;"/>
+            <Label fx:id="lblDineroEnviado"
+                   text="MXN $0.00"
+                   style="-fx-font-size: 20px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #A64D4D;"/>
 
             <Label text="Este mes"
                    style="-fx-text-fill: #987878;"/>
-
         </VBox>
 
     </HBox>
 
-    <!-- HISTORI -->
+    <!-- HISTORIAL DE MOVIMIENTOS -->
     <VBox spacing="15"
-          style="-fx-background-color: white; -fx-background-radius: 14; -fx-padding: 22;">
+          style="-fx-background-color: white;
+                 -fx-background-radius: 14;
+                 -fx-padding: 22;">
 
         <Label text="Actividad reciente"
                styleClass="titulo-seccion"/>
 
-        <HBox alignment="CENTER_LEFT" spacing="12">
-
-            <Label text="+"
-                   style="-fx-background-color: #E4F3E9; -fx-text-fill: #23834E; -fx-font-size: 22px; -fx-padding: 7 13; -fx-background-radius: 30;"/>
-
-            <VBox spacing="4">
-                <Label text="Depósito recibido"
-                       style="-fx-font-weight: bold;"/>
-                <Label text="24 nov. 2026 · Cuenta 2048"
-                       style="-fx-text-fill: #8994A3; -fx-font-size: 11px;"/>
-            </VBox>
-
-            <Region HBox.hgrow="ALWAYS"/>
-
-            <Label text="+ $25,000.00"
-                   style="-fx-text-fill: #23834E; -fx-font-weight: bold;"/>
-
-        </HBox>
-
         <Separator/>
 
-        <HBox alignment="CENTER_LEFT" spacing="12">
+        <!-- AQUÍ SE AGREGARÁN LOS MOVIMIENTOS DESDE JAVA -->
+        <VBox fx:id="contenedorMovimientos"
+              spacing="12">
 
-            <Label text="−"
-                   style="-fx-background-color: #F9E9E9; -fx-text-fill: #B44D4D; -fx-font-size: 22px; -fx-padding: 7 13; -fx-background-radius: 30;"/>
+            <Label text="Tus movimientos aparecerán aquí."
+                   styleClass="subtitulo"/>
 
-            <VBox spacing="4">
-                <Label text="Compra con tarjeta"
-                       style="-fx-font-weight: bold;"/>
-                <Label text="23 nov. 2026 · Tarjeta 2048"
-                       style="-fx-text-fill: #8994A3; -fx-font-size: 11px;"/>
-            </VBox>
-
-            <Region HBox.hgrow="ALWAYS"/>
-
-            <Label text="- $50.00"
-                   style="-fx-text-fill: #B44D4D; -fx-font-weight: bold;"/>
-
-        </HBox>
-
-        <Separator/>
-
-        <HBox alignment="CENTER_LEFT" spacing="12">
-
-            <Label text="+"
-                   style="-fx-background-color: #E4F3E9; -fx-text-fill: #23834E; -fx-font-size: 22px; -fx-padding: 7 13; -fx-background-radius: 30;"/>
-
-            <VBox spacing="4">
-                <Label text="Transferencia recibida"
-                       style="-fx-font-weight: bold;"/>
-                <Label text="22 nov. 2026 · Cuenta 2048"
-                       style="-fx-text-fill: #8994A3; -fx-font-size: 11px;"/>
-            </VBox>
-
-            <Region HBox.hgrow="ALWAYS"/>
-
-            <Label text="+ $500.00"
-                   style="-fx-text-fill: #23834E; -fx-font-weight: bold;"/>
-
-        </HBox>
-
-        <Separator/>
-
-        <HBox alignment="CENTER_LEFT" spacing="12">
-
-            <Label text="−"
-                   style="-fx-background-color: #F9E9E9; -fx-text-fill: #B44D4D; -fx-font-size: 22px; -fx-padding: 7 13; -fx-background-radius: 30;"/>
-
-            <VBox spacing="4">
-                <Label text="Pago de servicio"
-                       style="-fx-font-weight: bold;"/>
-                <Label text="20 nov. 2026 · Cuenta 2048"
-                       style="-fx-text-fill: #8994A3; -fx-font-size: 11px;"/>
-            </VBox>
-
-            <Region HBox.hgrow="ALWAYS"/>
-
-            <Label text="- $350.00"
-                   style="-fx-text-fill: #B44D4D; -fx-font-weight: bold;"/>
-
-        </HBox>
+        </VBox>
 
     </VBox>
 

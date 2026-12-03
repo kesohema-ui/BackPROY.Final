@@ -4,10 +4,10 @@
 
 <BorderPane
     xmlns:fx="http://javafx.com/fxml"
-    fx:controller="com.ejemplo.DashboardController"
+    fx:controller="com.ejemplo.controller.DashboardController"
     styleClass="dashboard">
 
-        <!-- Parte de arriba -->
+        <!-- LO DE ARRIBA -->
         <top>
             <HBox
                 alignment="CENTER_LEFT"
@@ -22,18 +22,20 @@
 
                 <VBox spacing="3" alignment="CENTER_RIGHT">
                     <Label
-                    text="Sophia"
+                    fx:id="lblNombreUsuario"
+                    text="Usuario"
                     styleClass="nombre-usuario"/>
 
                     <Label
-                    text="Cliente"
+                    fx:id="lblTipoUsuario"
+                    text="Tipo de usuario"
                     styleClass="tipo-usuario"/>
                 </VBox>
 
             </HBox>
             </top>
 
-        <!-- Parte del costado -->
+        <!-- LO DE A LADO -->
         <left>
             <VBox
                 spacing="20"
@@ -72,7 +74,7 @@
             </VBox>
         </left>
 
-        <!-- Parte del centro -->
+        <!-- LO DEL CENTRO -->
         <center>
             <ScrollPane
              fx:id="contenedorCentral"

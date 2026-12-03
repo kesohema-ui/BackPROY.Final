@@ -1,8 +1,8 @@
-
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
 <VBox xmlns:fx="http://javafx.com/fxml"
+       fx:controller="com.ejemplo.controller.TransferenciaController"
       spacing="22"
       styleClass="contenido-principal">
 
@@ -31,39 +31,50 @@
         <VBox spacing="7">
             <Label text="Cuenta de origen"
                    style="-fx-font-weight: bold;"/>
-            <ComboBox promptText="Selecciona tu cuenta"
-                      maxWidth="Infinity"/>
+            <ComboBox 
+              fx:id="cmbCuentaOrigen"
+              promptText="Selecciona tu cuenta"
+              maxWidth="Infinity"/>
+
         </VBox>
 
         <VBox spacing="7">
             <Label text="CLABE o cuenta de destino"
                    style="-fx-font-weight: bold;"/>
-            <TextField promptText="Ingresa los 18 dígitos de la CLABE"/>
+            <TextField
+             fx:id="txtCuentaDestino"
+             promptText="Ingresa los 18 dígitos de la CLABE"/>
         </VBox>
 
         <VBox spacing="7">
             <Label text="Nombre del beneficiario"
                    style="-fx-font-weight: bold;"/>
-            <TextField promptText="Nombre completo"/>
+            <TextField 
+              fx:id="txtNombreBeneficiario"
+              promptText="Nombre completo"/>
         </VBox>
 
         <VBox spacing="7">
             <Label text="Banco receptor"
                    style="-fx-font-weight: bold;"/>
-            <ComboBox promptText="Selecciona el banco"
-                      maxWidth="Infinity"/>
+            <ComboBox 
+              fx:id="cmbBancoReceptor"
+              promptText="Selecciona el banco"
+              maxWidth="Infinity"/>
         </VBox>
 
         <VBox spacing="7">
             <Label text="Importe a transferir"
                    style="-fx-font-weight: bold;"/>
-            <TextField promptText="MXN $0.00"/>
+               <TextField fx:id="txtCantidad" 
+                     promptText="MXN $0.00"/>
         </VBox>
 
         <VBox spacing="7">
             <Label text="Concepto"
                    style="-fx-font-weight: bold;"/>
-            <TextField promptText="Ej. Pago de servicio"/>
+            <TextField 
+            fx:id="txtConcepto" promptText="Ej. Pago de servicio"/>
         </VBox>
 
         <Separator/>
@@ -77,12 +88,12 @@
         </HBox>
 
         <Button text="Continuar transferencia"
-                maxWidth="Infinity"
-                style="-fx-background-color: #233B5B; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 9; -fx-padding: 13;"/>
+              onAction="#continuarTransferencia"
+              maxWidth="Infinity"
+              style="-fx-background-color: #233B5B; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 9; -fx-padding: 13;"/>
 
         <Label text="Verifica los datos antes de confirmar tu operación."
                style="-fx-text-fill: #8994A3; -fx-font-size: 11px;"/>
 
     </VBox>
-mvn 
 </VBox>

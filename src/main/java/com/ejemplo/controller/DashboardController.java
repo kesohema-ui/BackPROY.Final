@@ -1,25 +1,45 @@
+package com.ejemplo.controller;
 
-package com.ejemplo;
+import com.ejemplo.model.Usuario;
 
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Alert;
+import javafx.scene.control.Label;
 import javafx.scene.control.ScrollPane;
 import javafx.stage.Stage;
 
 public class DashboardController {
 
+    private Usuario usuario;
+
     @FXML
     private ScrollPane contenedorCentral;
 
-    @FXML 
-    private void initialize() {
-        cargarPestaña("/Inicio.fxml");
+    @FXML
+    private Label lblNombreUsuario;
+
+    @FXML
+    private Label lblTipoUsuario;
+
+    public void setUsuario(Usuario usuario) {
+
+        this.usuario = usuario;
+
+        if (usuario != null) {
+
+            lblNombreUsuario.setText(
+                usuario.getNombre() + " " + usuario.getApellido()
+            );
+
+            lblTipoUsuario.setText("Cliente");
+
+            cargarPestaña("/Inicio.fxml");
+        }
     }
 
-    
     @FXML
     private void btnInicio() {
         cargarPestaña("/Inicio.fxml");
@@ -59,6 +79,53 @@ public class DashboardController {
             );
 
             Parent root = loader.load();
+
+            if (ruta.equals("/Inicio.fxml")) {
+
+                InicioController inicioController =
+                    loader.getController();
+
+                inicioController.setUsuario(usuario);
+            }
+
+            if (ruta.equals("/Cuentas.fxml")) {
+
+                CuentaController cuentaController =
+                loader.getController();
+
+                cuentaController.setUsuario(usuario);
+            }
+
+            if (ruta.equals("/Movimientos.fxml")) {
+
+                MovimientosController movimientosController =
+                    loader.getController();
+
+                movimientosController.setUsuario(usuario);
+            }
+
+            if (ruta.equals("/Depositos.fxml")) {
+
+                DepositoController depositoController = loader.getController();
+                depositoController.setUsuario(usuario);
+            }
+
+            if (ruta.equals("/Transferencias.fxml")) {
+
+                TransferenciaController transferenciaController =
+                    loader.getController();
+
+                transferenciaController.setUsuario(usuario);
+            }
+
+            
+            if (ruta.equals("/Tarjetas.fxml")) {
+
+                TarjetaController tarjetaController =
+                    loader.getController();
+
+                tarjetaController.setUsuario(usuario);
+            }
 
             contenedorCentral.setContent(root);
 

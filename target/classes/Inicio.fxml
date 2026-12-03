@@ -1,87 +1,64 @@
+
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
 <VBox
     xmlns:fx="http://javafx.com/fxml"
+    fx:controller="com.ejemplo.controller.InicioController"
     spacing="20"
     styleClass="contenido-principal">
 
+    <!-- Bienvenida -->
     <Label
-        text="Bienvenida, Sophia"
+        fx:id="lblBienvenido"
+        text="Bienvenido"
         styleClass="titulo-principal"/>
 
     <Label
         text="Aquí puedes consultar el resumen de tus cuentas."
         styleClass="subtitulo"/>
 
-    <!-- Saldo -->
-    <VBox spacing="10" styleClass="tarjeta-saldo">
+    <!-- Saldo total -->
+    <VBox
+        spacing="10"
+        styleClass="tarjeta-saldo">
 
-        <Label text="Saldo disponible"/>
+        <Label text="Saldo total disponible"/>
 
         <Label
-            text="MXN $25,000.00"
+            fx:id="lblSaldoTotal"
+            text="MXN $0.00"
             styleClass="cantidad-saldo"/>
 
-        <Label text="Cuenta terminación •••• 2048"/>
+        <Label
+            fx:id="lblCantidadCuentas"
+            text="Consultando cuentas..."/>
 
     </VBox>
+
+    <!-- Resumen de cuentas -->
+    <Label
+        text="Mis cuentas"
+        styleClass="titulo-seccion"/>
+
+    <VBox
+        fx:id="contenedorResumenCuentas"
+        spacing="12"
+        styleClass="panel-movimientos"/>
 
     <!-- Operaciones -->
     <Label
         text="Operaciones bancarias"
         styleClass="titulo-seccion"/>
 
-    <VBox spacing="12" styleClass="panel-movimientos">
+    <VBox
+        spacing="12"
+        styleClass="panel-movimientos">
 
-        <HBox alignment="CENTER_LEFT">
-
-            <VBox spacing="4">
-                <Label text="Depósito recibido"/>
-                <Label text="24 de noviembre de 2026"/>
-            </VBox>
-
-            <Region HBox.hgrow="ALWAYS"/>
-
-            <Label
-                text="MXN $25,000.00"
-                styleClass="movimiento-positivo"/>
-
-        </HBox>
-
-        <Separator/>
-
-        <HBox alignment="CENTER_LEFT">
-
-            <VBox spacing="4">
-                <Label text="Compra con tarjeta"/>
-                <Label text="23 de noviembre de 2026"/>
-            </VBox>
-
-            <Region HBox.hgrow="ALWAYS"/>
-
-            <Label
-                text="MXN $50.00"
-                styleClass="movimiento-negativo"/>
-
-        </HBox>
-
-        <Separator/>
-
-        <HBox alignment="CENTER_LEFT">
-
-            <VBox spacing="4">
-                <Label text="Transferencia recibida"/>
-                <Label text="22 de noviembre de 2026"/>
-            </VBox>
-
-            <Region HBox.hgrow="ALWAYS"/>
-
-            <Label
-                text="MXN $500.00"
-                styleClass="movimiento-positivo"/>
-
-        </HBox>
+        <!-- Próximamente: movimientos reales -->
+        <Label
+            text="Aquí aparecerán tus movimientos bancarios."
+            styleClass="subtitulo"/>
 
     </VBox>
 

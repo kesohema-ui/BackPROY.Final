@@ -1,0 +1,10 @@
+classpath:C:\Users\keyla sophia\.m2\repository\org\openjfx\javafx-controls\21.0.6\javafx-controls-21.0.6.jar	306:1737493862000
+classpath:C:\Users\keyla sophia\.m2\repository\org\openjfx\javafx-graphics\21.0.6\javafx-graphics-21.0.6.jar	306:1737493878000
+classpath:C:\Users\keyla sophia\.m2\repository\org\openjfx\javafx-base\21.0.6\javafx-base-21.0.6.jar	302:1737493854000
+classpath:C:\Users\keyla sophia\.m2\repository\org\openjfx\javafx-fxml\21.0.6\javafx-fxml-21.0.6.jar	302:1795145384806
+classpath:C:\Users\keyla sophia\.m2\repository\com\mysql\mysql-connector-j\9.4.0\mysql-connector-j-9.4.0.jar	2591877:1795559890350
+classpath:C:\Users\keyla sophia\.m2\repository\com\google\protobuf\protobuf-java\4.31.1\protobuf-java-4.31.1.jar	1873183:1795559890562
+modulepath:C:\Users\keyla sophia\.m2\repository\org\openjfx\javafx-controls\21.0.6\javafx-controls-21.0.6-win.jar	2585171:1737493863000
+modulepath:C:\Users\keyla sophia\.m2\repository\org\openjfx\javafx-graphics\21.0.6\javafx-graphics-21.0.6-win.jar	5942324:1737493881000
+modulepath:C:\Users\keyla sophia\.m2\repository\org\openjfx\javafx-base\21.0.6\javafx-base-21.0.6-win.jar	753980:1737493859000
+modulepath:C:\Users\keyla sophia\.m2\repository\org\openjfx\javafx-fxml\21.0.6\javafx-fxml-21.0.6-win.jar	130176:1795145384901

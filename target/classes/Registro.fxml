@@ -1,4 +1,3 @@
-
 <?import javafx.scene.control.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
@@ -7,7 +6,7 @@
 <VBox
     
     xmlns:fx="http://javafx.com/fxml"
-    fx:controller="com.ejemplo.RegistroController"
+    fx:controller="com.ejemplo.controller.RegistroController"
     alignment="CENTER"
     spacing="20"
     styleClass="root-banco">   

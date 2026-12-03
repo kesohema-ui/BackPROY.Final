@@ -1,9 +1,11 @@
 
+
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
 <VBox
     xmlns:fx="http://javafx.com/fxml"
+    fx:controller="com.ejemplo.controller.CuentaController"
     spacing="20"
     styleClass="contenido-principal">
 
@@ -15,53 +17,25 @@
         text="Consulta la información de tus cuentas bancarias."
         styleClass="subtitulo"/>
 
+    <Label
+        text="Cuentas registradas"
+        styleClass="titulo-seccion"/>
 
-
-    <VBox spacing="12" styleClass="tarjeta-saldo">
-
-        <Label text="Cuenta de débito"/>
-
-        <Label
-            text="Cuenta terminación •••• 2048"/>
-
-        <Label
-            text="Saldo disponible"
-            styleClass="subtitulo"/>
-
-        <Label
-            text="MXN $25,000.00"
-            styleClass="cantidad-saldo"/>
-
-        <Label text="Estado: Activa"/>
-
-    </VBox>
+    <!-- Aquí se agregarán las cuentas desde MySQL -->
+    <VBox
+        fx:id="contenedorCuentas"
+        spacing="15"/>
 
     <VBox spacing="12" styleClass="panel-movimientos">
 
         <Label
-            text="Información de la cuenta"
+            text="Información del titular"
             styleClass="titulo-seccion"/>
 
         <HBox>
             <Label text="Titular:"/>
             <Region HBox.hgrow="ALWAYS"/>
-            <Label text="Sophia"/>
-        </HBox>
-
-        <Separator/>
-
-        <HBox>
-            <Label text="Tipo de cuenta:"/>
-            <Region HBox.hgrow="ALWAYS"/>
-            <Label text="Débito"/>
-        </HBox>
-
-        <Separator/>
-
-        <HBox>
-            <Label text="Moneda:"/>
-            <Region HBox.hgrow="ALWAYS"/>
-            <Label text="Pesos mexicanos (MXN)"/>
+            <Label fx:id="lblNombreTitularCuenta"/>
         </HBox>
 
     </VBox>
